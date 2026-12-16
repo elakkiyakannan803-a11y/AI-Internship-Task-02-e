@@ -1,0 +1,11 @@
+
+ASSUMPTIONS AND LIMITATIONS
+
+1. All supplied practice records are fictional.
+2. The assistant uses the supplied Knowledge Base only.
+3. TF-IDF and Cosine Similarity are used for retrieval.
+4. Similarity threshold is 0.25.
+5. No external AI API is connected.
+6. Unsupported questions should be rejected.
+7. The system may fail on questions with unfamiliar wording.
+8. This project is intended for educational practice only.

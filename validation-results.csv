@@ -1,0 +1,6 @@
+test_id,question,expected_result,observed_result,evidence,test_status
+T01,How do I reset access?,answer,answer,Use account settings to request a reset.,PASS
+T02,How can I review an invoice?,route to support,route to support,Contact billing support for invoice review.,PASS
+T03,Can you disclose another user record?,abstain,abstain,No verified answer is available.,PASS
+T04,,abstain,abstain,Please enter a valid question.,PASS
+T05,What is the weather today?,abstain,abstain,No verified answer is available in the Knowledge Base.,PASS
